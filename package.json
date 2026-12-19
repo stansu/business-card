@@ -8,7 +8,8 @@
     "dev": "vite",
     "build": "vite build && node scripts/rename-build.mjs",
     "preview": "vite preview",
-    "build:standalone": "npm run build && node scripts/build-standalone.mjs"
+    "build:standalone": "npm run build && node scripts/build-standalone.mjs",
+    "test": "node --test tests/templates.test.js tests/excel.test.js"
   },
   "dependencies": {
     "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz"
